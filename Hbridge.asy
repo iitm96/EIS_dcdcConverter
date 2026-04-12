@@ -1,0 +1,28 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 48 112 -64 -95
+TEXT -60 -3 Left 2 H-Bridge
+PIN -64 -80 RIGHT 8
+PINATTR PinName Vgin_LT
+PINATTR SpiceOrder 1
+PIN -64 -32 RIGHT 8
+PINATTR PinName Vgin_LB
+PINATTR SpiceOrder 2
+PIN 48 -80 LEFT 8
+PINATTR PinName Vgin_RT
+PINATTR SpiceOrder 3
+PIN 48 -32 LEFT 8
+PINATTR PinName Vgin_RB
+PINATTR SpiceOrder 4
+PIN -64 32 RIGHT 8
+PINATTR PinName Vdc_in
+PINATTR SpiceOrder 5
+PIN 48 32 LEFT 8
+PINATTR PinName Vdc_out
+PINATTR SpiceOrder 6
+PIN -64 80 RIGHT 8
+PINATTR PinName Vdc_left
+PINATTR SpiceOrder 7
+PIN 0 112 TOP 8
+PINATTR PinName Vdc_right
+PINATTR SpiceOrder 8

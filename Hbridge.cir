@@ -1,0 +1,2 @@
+.subckt Hbridge Vgin_LT Vgin_LB Vgin_RT Vgin_RB Vdc_in 0 Vdc_out+ Vdc_out-
+.ends Hbridge

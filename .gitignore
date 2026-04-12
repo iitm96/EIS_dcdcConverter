@@ -1,0 +1,9 @@
+*.raw
+*.log
+*.op.raw
+*.net
+*.txt
+InfineonModels/
+spiceModels/
+TImodels/
+AdditionalSchematics/

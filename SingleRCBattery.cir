@@ -1,0 +1,2 @@
+.subckt SingleRCBattery Vbat+ Vbat-
+.ends SingleRCBattery

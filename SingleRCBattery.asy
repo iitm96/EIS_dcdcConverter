@@ -1,0 +1,10 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 32 32 -32 -24
+RECTANGLE Normal 10 -24 -8 -32
+PIN 0 -32 BOTTOM 8
+PINATTR PinName Vbat+
+PINATTR SpiceOrder 1
+PIN 0 32 TOP 8
+PINATTR PinName Vbat-
+PINATTR SpiceOrder 2
